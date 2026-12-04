@@ -1,0 +1,17 @@
+{
+  "experiment": "REV-002-TAXONOMY",
+  "scope": "formal consistency checks on three explicitly chosen opposition operators",
+  "candidate_rule": {
+    "formula": "q(s_after) = J(q(s_before)); J(J(q)) = q; J(q(s_before)) != q(s_before)",
+    "interpretation": "a tracked property reaches its independently defined opposed counterpart under an involutive opposition map"
+  },
+  "checks": {
+    "relation_converse_twice_returns_original": true,
+    "polarity_opposition_twice_returns_original": true,
+    "chirality_opposition_twice_returns_original": true,
+    "examples_have_nontrivial_opposed_states": true,
+    "degenerate_chirality_is_fixed": true
+  },
+  "all_checks_passed": true,
+  "limitation": "The opposition map is supplied by each model; the checks do not prove a canonical map exists for every possible system."
+}
