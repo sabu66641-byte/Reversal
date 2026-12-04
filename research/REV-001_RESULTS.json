@@ -1,0 +1,55 @@
+{
+  "experiment": "REV-001",
+  "method": "exhaustive enumeration of all binary relations on labeled finite carriers",
+  "scope": "mathematical/computational model only; not empirical evidence about nature",
+  "summary_by_carrier_size": {
+    "1": {
+      "carrier_size": 1,
+      "relation_count": 2,
+      "symmetric_fixed_points": 2,
+      "non_symmetric_relations": 0,
+      "ordered_relation_state_pairs": 4,
+      "pairs_where_second_is_exact_converse": 2,
+      "pairs_where_second_is_distinct_exact_converse": 0,
+      "converse_is_involution_for_all": true,
+      "edge_loop_degree_invariants_verified": true
+    },
+    "2": {
+      "carrier_size": 2,
+      "relation_count": 16,
+      "symmetric_fixed_points": 8,
+      "non_symmetric_relations": 8,
+      "ordered_relation_state_pairs": 256,
+      "pairs_where_second_is_exact_converse": 16,
+      "pairs_where_second_is_distinct_exact_converse": 8,
+      "converse_is_involution_for_all": true,
+      "edge_loop_degree_invariants_verified": true
+    },
+    "3": {
+      "carrier_size": 3,
+      "relation_count": 512,
+      "symmetric_fixed_points": 64,
+      "non_symmetric_relations": 448,
+      "ordered_relation_state_pairs": 262144,
+      "pairs_where_second_is_exact_converse": 512,
+      "pairs_where_second_is_distinct_exact_converse": 448,
+      "converse_is_involution_for_all": true,
+      "edge_loop_degree_invariants_verified": true
+    }
+  },
+  "structural_change_counterexample": {
+    "base_relation": [[0, 1]],
+    "changed_relation": [[0, 2], [1, 0]],
+    "base_converse": [[1, 0]],
+    "changed_equals_base_converse": false,
+    "edge_counts": [1, 2]
+  },
+  "one_object_nontrivial_directional_reversals": 0,
+  "interpretation": [
+    "Converse reversal is a precise operation on a fixed binary-relation type.",
+    "It is involutive and preserves edge count and loop count; it swaps in-degree and out-degree.",
+    "Some relations are their own converse (symmetric relations), so not every relation has a distinct reversed state.",
+    "Arbitrary changes of relation state are not necessarily exact converses.",
+    "This does not establish that every non-converse change is a meaningful reversal; that depends on an independently specified opposition criterion."
+  ]
+}
