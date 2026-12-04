@@ -1,0 +1,26 @@
+{
+  "experiment": "REV-001 symmetry addendum",
+  "method": "exhaustive enumeration under all permutations of labeled finite carriers",
+  "scope": "mathematical/computational model only",
+  "results": {
+    "2": {
+      "carrier_size": 2,
+      "all_binary_relations": 16,
+      "relations_invariant_under_every_relabeling": 4,
+      "invariant_relation_sizes": [0, 2, 2, 4]
+    },
+    "3": {
+      "carrier_size": 3,
+      "all_binary_relations": 512,
+      "relations_invariant_under_every_relabeling": 4,
+      "invariant_relation_sizes": [0, 3, 6, 9]
+    },
+    "4": {
+      "carrier_size": 4,
+      "all_binary_relations": 65536,
+      "relations_invariant_under_every_relabeling": 4,
+      "invariant_relation_sizes": [0, 4, 12, 16]
+    }
+  },
+  "interpretation": "For n=2,3,4 exactly four binary relations are invariant under every relabeling: empty, identity, inequality, and universal. No particular pair can be singled out as a unique opposite pair without additional structure."
+}
