@@ -15,6 +15,9 @@
 - [REV-001: 逆転の根源構造](research/REV-001_ROOT_STRUCTURE.md)
 - [REV-001 計算結果](research/REV-001_RESULTS.json)
 - [REV-001 実験コード](experiments/rev001_relation_reversal.py)
+- [REV-001 対称性追加実験](research/REV-001_SYMMETRY_ADDENDUM.md)
+- [対称性実験コード](experiments/rev001_symmetry_test.py)
+- [対称性実験結果](research/REV-001_SYMMETRY_RESULTS.json)
 
 ## 現時点の中心問題
 
