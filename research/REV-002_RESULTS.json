@@ -1,0 +1,57 @@
+{
+  "experiment": "REV-002",
+  "model": {
+    "free_energy": "V(m;h) = -m^2/2 + m^4/4 - h*m",
+    "relaxation_law": "dm/dt = m - m^3 + h",
+    "scope": "uniform mean-field Landau toy model; not a real-material prediction"
+  },
+  "analytic_reference": {
+    "spinodal_magnitude": 0.3849001794597505,
+    "spinodal_m_values": [-0.5773502691896258, 0.5773502691896258],
+    "jump_destination_at_up_spinodal": 1.1547005383792517,
+    "coexistence_field": 0.0
+  },
+  "numerical_results": {
+    "step_0.004": {
+      "up_jump_interval": [0.384000000000001, 0.388000000000001],
+      "down_jump_interval": [-0.384000000000001, -0.388000000000001],
+      "m_at_zero_up": -1.0000000004818026,
+      "m_at_zero_down": 1.0000000004818026
+    },
+    "step_0.002": {
+      "up_jump_interval": [0.384000000000001, 0.386000000000001],
+      "down_jump_interval": [-0.384000000000001, -0.386000000000001],
+      "m_at_zero_up": -1.0000000004802432,
+      "m_at_zero_down": 1.0000000004802432
+    },
+    "step_0.001": {
+      "up_jump_interval": [0.384000000000001, 0.3850000000000009],
+      "down_jump_interval": [-0.384000000000001, -0.3850000000000009],
+      "up_m_before": -0.6000000623,
+      "up_m_after": 1.1547338091,
+      "down_m_before": 0.6000000623,
+      "down_m_after": -1.1547338091,
+      "m_at_zero_up": -1.000000000487724,
+      "m_at_zero_down": 1.000000000487724
+    },
+    "step_0.0005": {
+      "up_jump_interval": [0.3844999999998695, 0.38499999999986945],
+      "down_jump_interval": [-0.3844999999998695, -0.38499999999986945],
+      "m_at_zero_up": -1.000000000485095,
+      "m_at_zero_down": 1.000000000485095
+    }
+  },
+  "checks": {
+    "opposite_zero_field_states": true,
+    "switches_near_analytic_spinodals": true,
+    "step_refinement": true
+  },
+  "interpretation": [
+    "The order parameter reverses sign as the external field is swept.",
+    "The switch point depends on sweep direction: hysteresis.",
+    "At h=0, opposite states persist depending on history.",
+    "The equilibrium coexistence field h=0 differs from metastability-loss spinodal fields.",
+    "Current control value alone does not determine state in this model.",
+    "This is a simulation, not empirical evidence about a real sample or a universal law."
+  ]
+}
